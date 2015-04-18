@@ -5,4 +5,4 @@
 This page will be completed as time allows, stay tuned.
 
 Contents:
-  1. [Development Notes](flux-react-example/wiki/Development-Notes)
+  1. [Development Notes](https://github.com/localnerve/flux-react-example/wiki/Development-Notes)
