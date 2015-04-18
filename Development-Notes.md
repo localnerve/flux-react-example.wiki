@@ -25,3 +25,8 @@ These are configured for flux-react-example in configs/mail.
 In development mode, flux-react-example defaults to post outgoing mail to a local AMQP broker.
 If one does not exist, in the browser you should get a 400 response from the POST that creates a new contact.
 If one does exist, the new contact is added to the queue. You can run the contact worker process to send the queued mail message to a well-known mail service.
+
+### Queue
+Here is what I did to setup the AMQP queue on my development machine:
+  1. [Debian Install](https://www.rabbitmq.com/install-debian.html)
+  2. [Enable Management](https://www.rabbitmq.com/management.html)
