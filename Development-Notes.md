@@ -20,11 +20,11 @@ plato -r -d reports/plato -l .jshintrc -t "Flux-React-Example" -x 'node_modules\
 ## Contact Service
 When the flux-react-example creates a contact, it calls the Contact Service. On the server, the Contact Service inserts a new contact into an AMQP compliant queue, which is picked up by a queue consumer worker process. When a new contact is inserted into the queue, the queue consumer worker is notified and it sends the mail using a well-known mail service.
 
-The flux-react-example mail service relies on node packages:
+The flux-react-example Contact Service relies on node packages:
   1. [amqplib](https://github.com/squaremo/amqp.node/)
   2. [nodemailer](https://github.com/andris9/Nodemailer)
 
-These are configured for flux-react-example in configs/mail.
+These are configured for flux-react-example in configs/contact.
 
 ### Results
 In development mode, flux-react-example defaults to post outgoing mail to a local AMQP broker.
