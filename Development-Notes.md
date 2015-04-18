@@ -12,8 +12,8 @@ I'm opting for using global plato, `npm install -g plato`, to keep development t
 plato -r -d reports/plato -l .jshintrc -t "Flux-React-Example" -x 'node_modules\/*|dist\/*|assets\/*|reports\/*|tmp\/*|Gruntfile.js' ./**
 ```
 
-## Mail Service
-When the flux-react-example creates a contact, it uses it's mail service. On the server, the mail service inserts a new contact into an AMQP compliant queue, which is picked up by a queue consumer worker process. When a new contact is inserted into the queue, the queue consumer worker is notified and it sends the mail using a well-known mail service.
+## Contact Service
+When the flux-react-example creates a contact, it calls the Contact Service. On the server, the Contact Service inserts a new contact into an AMQP compliant queue, which is picked up by a queue consumer worker process. When a new contact is inserted into the queue, the queue consumer worker is notified and it sends the mail using a well-known mail service.
 
 The flux-react-example mail service relies on node packages:
   1. [amqplib](https://github.com/squaremo/amqp.node/)
