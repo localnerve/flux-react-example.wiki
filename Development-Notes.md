@@ -7,7 +7,8 @@ This page contains notes as a developer I'm collecting as I go.
 Cloudinary is the most capable and best performing cloud image service on Heroku. It is not even close, as I found out in real life via issue #45.  
 To make use of Cloudinary, you have to place the images there yourself (I've not included a task for this making use of Cloudinary npm). However, that's pretty easy for small numbers of images.  
 On the cloud host (Heroku in this example), make sure to set IMAGE_SERVICE_URL to 'http://res.cloudinary.com' and CLOUD_NAME to the name of your cloud on Cloudinary.
-The background images named in the routes in FRED will be pulled off your cloud and sized automatically as required.
+The background images named in the routes in FRED will be pulled off your cloud and sized automatically as required.  
+I would have made use of the Cloudinary npm package for service requests, but it is huge. For example, you can't just include the util url part of the package, and you must load the entire lib which includes lodash (so it has to all be there in your client-side bundle - Even all of lodash!).
 
 ## Code Analysis
 ### Codacy
