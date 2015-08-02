@@ -6,9 +6,10 @@ In general, this is an isomorphic (or universal) app, meaning that it renders on
 The javascript is entirely optional, and acts as a feature and performance enhancer. Without it, the app simply acts as a simple, standard website, rendering html and css to the browser with each request going back to the server.
 
 
-
 ## Flux Flow
-Todo
+
+<img src="https://raw.githubusercontent.com/facebook/flux/master/docs/img/flux-diagram-white-background.png" style="width: 100%;" />
+The defacto explanation of the flux flow is [here](https://facebook.github.io/flux/docs/overview.html), complete with diagrams.
 
 ## Actions
 Todo
