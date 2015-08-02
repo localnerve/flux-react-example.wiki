@@ -4,7 +4,7 @@ This page contains notes as a developer I'm collecting as I go.
 
 ## Config Notes
 ### Cloudinary
-To make use of Cloudinary, you have to place the images there yourself (there is no task for this). However, that's pretty easy for small numbers of images.
+To make use of Cloudinary, you have to place the images there yourself (there is no task for this). However, that's pretty easy for small numbers of images.  
 On the cloud host (Heroku in this example), make sure to set IMAGE_SERVICE_URL to 'http://res.cloudinary.com' and CLOUD_NAME to the name of your cloud on Cloudinary.
 The background images named in the routes in FRED will be pulled off your cloud and sized automatically as required.
 
