@@ -7,7 +7,8 @@ This app exposes two basic services:
 The data service that provides the content and data for this example is just a [Github repo](http://github.com/localnerve/flux-react-example-data) with a simple resource model. The resource model defines application routes, content, and models that go with each app route.  
 A github repo was chosen for this example to present a simple, familiar backend. Also, you can understand the data model format at a glance without reading any code.
 
-Two types of routes are used in this example. Both route types have additional models associated with that can vary per-route.
+Two types of routes are used in this example. Both route types have additional models associated with them for consumption by various areas of the application. Additional associated models can be assigned to them, and these can vary per-route.
+
 * **Simple Content** which references a content markdown document. This type of route references the `ContentPage` compoent and is consumed by the ContentPage component. 
 * **Complex Content** which references a json response. This type of route references a specific component for consumption, in this example the `Contact` component.
 
