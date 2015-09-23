@@ -8,7 +8,7 @@ To figure out when the rate limit window will reset (so you can continue):
 
 1. Get the UTC Epoch seconds of when it will reset
 ```
-curl -i 'https://api.github.com/repo/<username>/rate_limit'
+curl -i 'https://api.github.com/rate_limit'
 ```
 Copy the number next to the header: X-RateLimit-Reset:
 
