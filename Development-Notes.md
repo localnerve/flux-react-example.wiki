@@ -14,7 +14,7 @@ Copy the number next to the header: X-RateLimit-Reset:
 
 2. Convert this into a human readable date time at [epochconverter.com](http://www.epochconverter.com/)
 
-3. Take a break until then!
+3. Take a break until then. It's usually an hour after you hit the limit.
 
 ## Config Notes
 ### Cloudinary
