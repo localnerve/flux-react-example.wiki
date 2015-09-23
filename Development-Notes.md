@@ -2,6 +2,20 @@
 
 This page contains notes as a developer I'm collecting as I go.
 
+## Github API Rate Limit
+If you are developing something that requires a lot of starting and stopping of the server, you will hit the Github public API rate limit.
+To figure out when the rate limit window will reset (so you can continue):
+
+1. Get the UTC Epoch seconds of when it will reset
+```
+curl -i 'https://api.github.com/repo/<username>/rate_limit'
+```
+Copy the number next to the header: X-RateLimit-Reset:
+
+2. Convert this into a human readable date time at [epochconverter.com](http://www.epochconverter.com/)
+
+3. Take a break until then!
+
 ## Config Notes
 ### Cloudinary
 Cloudinary is the most capable and best performing cloud image service on Heroku. Others are not even close, as I found out in real life via issue #45.  
